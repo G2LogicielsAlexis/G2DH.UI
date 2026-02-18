@@ -1,0 +1,29 @@
+﻿/* Override MudNavLink default horizontal layout */
+::deep #NavMenu .mud-nav-link {
+    width: 100px;
+    height: 100px;
+    padding: 0;
+    display: flex;
+}
+
+/* Change internal layout to vertical */
+::deep .mud-nav-link-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+    margin: 0 !important;
+}
+
+/* Label styling */
+::deep .nav-label {
+    font-size: 0.75rem;
+    text-align: center;
+}
+
+/* Optional active highlight */
+::deep #NavMenu .mud-nav-link.active {
+    background-color: rgba(0,0,0,0.08);
+}

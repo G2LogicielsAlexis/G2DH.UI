@@ -1,0 +1,21 @@
+{
+  "palettes": [
+    {
+      "Primary": "#00A0E1",
+      "Secondary": "#00A0E161",
+      "TextPrimary": "#424242",
+      "TextDisabled": "#00000060",
+      "Background": "#ffffff",
+      "BackgroundGrey": "#f5f5f5",
+      "ActionDisabled": "#00000042",
+      "ActionDisabledBackground": "#0000001e",
+      "Surface": "#ffffff",
+      "AppbarBackground": "#ffffff",
+      "TableHover": "#DDF2FB"
+    },
+    {
+      "Primary": "#00A0E1",
+      "Secondary": "#00A0E161"
+    }
+  ]
+}

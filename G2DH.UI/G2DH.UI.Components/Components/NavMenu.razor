@@ -1,0 +1,21 @@
+﻿@inherits NavMenuBase
+@using Microsoft.AspNetCore.Components.Routing
+
+
+@namespace G2DH.UI.Components
+
+<div>
+    <MudNavMenu id="NavMenu" Bordered>
+        @if (NavManager != null)
+        {
+            @foreach (var item in NavManager.NavItems)
+            {
+                <MudNavLink Href="@item.Href" Match="NavLinkMatch.Prefix">
+                    <MudIcon Icon="@item.Icon" Style="font-size: 40px"/>
+                    <span class="nav-label">@item.Title</span>
+                </MudNavLink>
+            }
+        }
+    </MudNavMenu>
+    
+</div>
